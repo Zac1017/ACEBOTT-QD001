@@ -60,8 +60,8 @@ void loop() {
     calculateMecanum(vy, vx, omega,wheelSpeeds);
     
     ACB_SmartCar.motorControl(1, (int) (wheelSpeeds[0] * 255));
-    ACB_SmartCar.motorControl(2, (int) (wheelSpeeds[1] * 255));
-    ACB_SmartCar.motorControl(3, (int) (wheelSpeeds[2]* 255));
+    ACB_SmartCar.motorControl(2, (int) (wheelSpeeds[2] * 255));
+    ACB_SmartCar.motorControl(3, (int) (wheelSpeeds[1]* 255));
     ACB_SmartCar.motorControl(4, (int) (wheelSpeeds[3] * 255));
 
   } else {
